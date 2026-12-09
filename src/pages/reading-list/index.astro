@@ -1,0 +1,156 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+import Header from "../../components/shared/Header.astro";
+import Footer from "../../components/shared/Footer.astro";
+
+import "../../styles/blog/blog-post.css";
+---
+
+<Layout
+    title="Reading List - Abdulrahman Sultan"
+    description="A collection of links to books, articles and resources for those interested in tech and self-improvement."
+>
+    <Header links={[{ label: "Home", href: "/" }]} />
+
+    <main id="top">
+        <div class="container">
+            <div class="post-content">
+                <h1>My Reading List</h1>
+
+                <blockquote>
+                    This is a collection of links to books, articles and
+                    resources that I found useful. It includes career and
+                    technical advice aimed at a computer-science oriented
+                    individual but also has self-improvement resources that can
+                    apply to any audience.
+                </blockquote>
+
+                <h2>Technical</h2>
+
+                <p>
+                    Resources which focus on software-engineering at scale,
+                    databases and programming languages
+                </p>
+
+                <ul>
+                    <li>
+                        <a href="https://slack.engineering/real-time-messaging/">
+                            (Slack) Real-time messaging:{" "}
+                        </a>{" "}
+                        This taught me how multiple systems come together,
+                        distributing load across systems and introduced me to
+                        consistent hashing
+                    </li>
+
+                    <li>
+                        <a href="https://planetscale.com/blog/massively-parallel-postgres-backups">
+                            (PlanetScale) Massively parallel Postgres
+                            backups:{" "}
+                        </a>{" "}
+                        This taught me the complexity that comes to databases at
+                        scale, introduced me to database sharding and WAL
+                        (itself and WAL replays)
+                    </li>
+                </ul>
+
+                <!-- Uncomment when moving items from to-read to here
+                <h2>Career</h2>
+
+                <p>
+                    Resources which focus on career advice, work culture and
+                    similar topics related to SWE
+                </p>
+
+                <ul>
+
+                </ul>
+
+                -->
+
+                <h2>General</h2>
+
+                <p>
+                    Resources which focus on life advice, self-improvement, or
+                    anything else which doesn't fit alongside career or
+                    technical resources
+                </p>
+
+                <h3>Metacognition (learning how to learn)</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://www.amazon.co.uk/Art-Doing-Science-Engineering-Learning/dp/1732265178">
+                            The Art of Doing Science and Engineering - Learning
+                            how to learn :{" "}
+                        </a>{" "}
+                        A book on how to approach problems, using mathematics
+                        and computer science as examples. It is aimed at those
+                        with an engineering undergraduate or similar background.
+                    </li>
+                </ul>
+
+                <h3>Life Advice</h3>
+
+                <ul>
+                    <li>
+                        <a href="https://theunintuitive.com/p/100-lessons-for-your-20s">
+                            100 lessons for your 20s:{" "}
+                        </a>{" "}
+                        Advice to young (possibly naïve) people on how to
+                        navigate a career, approach problems and have fun
+                    </li>
+                </ul>
+
+                <h2>To Read</h2>
+
+                <p>
+                    Resources which have caught my eye via a number of ways
+                    including word-of-mouth, summaries and the context of the
+                    author behind it.
+                </p>
+
+                <ul>
+                    <li>
+                        <a href="https://cursor.com/blog/git-at-any-scale#whats-hard-about-git">
+                            (Cursor) Git at scale:{" "}
+                        </a>{" "}
+                        From word-of-mouth it's clear the article intends to
+                        explain the issues with using Git at a large-scale,
+                        relating to the rise in GitHub outages as a result of
+                        increased PRs and issues by agents
+                    </li>
+
+                    <li>
+                        <a href="https://www.seangoedecke.com/ratchet-effects/">
+                            Engineering reputation at large companies:{" "}
+                        </a>{" "}
+                        The summary says the (short) article intends to discuss
+                        how to go up through the ranks within a company, and
+                        assess why others don't.
+                    </li>
+
+                    <li>
+                        <a href="https://www.seangoedecke.com/pure-and-impure-engineering/ ">
+                            Pure and impure engineering:{" "}
+                        </a>{" "}
+                        The summary makes it clear that the article intends to
+                        describe why engineers can have such conflicting
+                        opinions amongst each other.
+                    </li>
+
+                    <li>
+                        <a href="https://shahar.blog/2026/11/08/on-being-an-engineer-in-2026/">
+                            On being an engineer in 2026:{" "}
+                        </a>{" "}
+                        This talks about the reality of software engineering in
+                        2026 and addresses fears that software engineers are on
+                        the brink of losing their jobs.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <Footer />
+</Layout>
